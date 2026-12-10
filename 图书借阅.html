@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>图书借阅 - 校园网</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>校园综合服务平台</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">返回官网</a></li>
+                        <li><a href="校园网.html">校园网首页</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                        <li><a href="课程表.html">课程表</a></li>
+                        <li><a href="图书借阅.html" class="active">图书借阅</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                        <li><a href="校园墙.html">校园墙</a></li>
+                        <li><a href="校园外卖.html">校园外卖</a></li>
+                        <li><a href="匿名树洞.html">匿名树洞</a></li>
+                        <li><a href="登录.html">退出登录</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background-image:linear-gradient(180deg, rgba(48,6,6,.5), rgba(48,6,6,.68)), url('images/风光-图书馆.jpg');">
+        <div>
+            <h2>图书借阅</h2>
+            <p>Library Services</p>
+        </div>
+    </div>
+
+    <div class="crumb"><div class="container"><a href="index.html">首页</a><span>/</span><span>图书借阅</span></div></div>
+    <div class="page-main">
+        <div class="container">
+            <div class="page-layout">
+                <div class="side-menu">
+                    <h3>图书馆</h3>
+                    <ul>
+                        <li><a href="图书借阅.html" class="active">我的借阅</a></li>
+                        <li><a href="图书借阅.html#search">馆藏检索</a></li>
+                        <li><a href="图书借阅.html#newbooks">新书推荐</a></li>
+                        <li><a href="图书借阅.html#rules">借阅规则</a></li>
+                        <li><a href="图书借阅.html#hours">开放时间</a></li>
+                    </ul>
+                </div>
+
+                <div class="content-area">
+                    <h3>我的借阅</h3>
+
+                    <div class="book-item">
+                        <div class="book-cover">新能源汽车技术概论</div>
+                        <div class="book-info">
+                            <h4>新能源汽车技术概论</h4>
+                            <p>作者：王建国</p>
+                            <p>出版社：机械工业出版社</p>
+                            <p>索书号：U469.72/12</p>
+                            <p>借出日期：2026-11-01</p>
+                            <p>应还日期：<span class="due-date">2026-11-21</span></p>
+                            <span class="book-status status-borrowed">借阅中</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item">
+                        <div class="book-cover">汽车故障诊断与维修</div>
+                        <div class="book-info">
+                            <h4>汽车故障诊断与维修</h4>
+                            <p>作者：张明远</p>
+                            <p>出版社：人民交通出版社</p>
+                            <p>索书号：U472.4/8</p>
+                            <p>借出日期：2026-11-05</p>
+                            <p>应还日期：<span class="due-date">2026-11-25</span></p>
+                            <span class="book-status status-borrowed">借阅中</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item">
+                        <div class="book-cover">高等数学（上册）</div>
+                        <div class="book-info">
+                            <h4>高等数学（上册）</h4>
+                            <p>作者：同济大学数学系</p>
+                            <p>出版社：高等教育出版社</p>
+                            <p>索书号：O13/56</p>
+                            <p>借出日期：2026-10-20</p>
+                            <p>应还日期：<span class="due-date">2026-11-09</span></p>
+                            <span class="book-status status-borrowed">借阅中</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item">
+                        <div class="book-cover">大学生职业发展与就业指导</div>
+                        <div class="book-info">
+                            <h4>大学生职业发展与就业指导</h4>
+                            <p>作者：李淑华</p>
+                            <p>出版社：北京理工大学出版社</p>
+                            <p>索书号：G647.38/3</p>
+                            <p>借出日期：2026-10-15</p>
+                            <p>应还日期：2026-10-30</p>
+                            <span class="book-status status-available">已归还</span>
+                        </div>
+                    </div>
+
+                    <div class="book-item">
+                        <div class="book-cover">毛泽东思想和中国特色社会主义理论体系概论</div>
+                        <div class="book-info">
+                            <h4>毛泽东思想和中国特色社会主义理论体系概论</h4>
+                            <p>作者：本书编写组</p>
+                            <p>出版社：高等教育出版社</p>
+                            <p>索书号：D61/12</p>
+                            <p>借出日期：2026-10-10</p>
+                            <p>应还日期：2026-10-25</p>
+                            <span class="book-status status-available">已归还</span>
+                        </div>
+                    </div>
+
+                    <h4 id="rules" style="margin-top:40px;">借阅规则</h4>
+                    <ul>
+                        <li>学生每次最多可借阅 5 本图书，借阅期限为 20 天。</li>
+                        <li>到期前可续借 1 次，续借期限为 10 天。</li>
+                        <li>逾期未还将暂停借阅权限，并按规定收取逾期费用。</li>
+                        <li>图书如有遗失、严重损坏，应按规定赔偿。</li>
+                    </ul>
+                    <h3 id="search" style="margin-top:56px;">馆藏检索</h3>
+                    <p>馆藏图书按中图法分类排架，一层为社科与文学，二层为专业与技术类，三层为期刊与工具书，四层为自习区与专题展架。</p>
+                    <ul>
+                        <li>在校园网「图书借阅」中输入书名、作者或 ISBN 即可查询馆藏位置与在借状态。</li>
+                        <li>汽车维修、新能源汽车类专业图书集中在二层东侧 T 类书架，工具书不外借。</li>
+                        <li>未检索到的图书可提交「荐购申请」，采编室每学期集中采购一次。</li>
+                    </ul>
+
+                    <h3 id="newbooks" style="margin-top:56px;">新书推荐</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h4>《新能源汽车动力电池技术》</h4>
+                            <p>系统讲解电芯、模组与电池包结构，配 12 个检修案例，适合三电方向学生进阶阅读。</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>《汽车诊断思维与实战》</h4>
+                            <p>从故障现象推到故障点，强调问诊与数据流分析，可与《汽车故障诊断》课程配套使用。</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>《智能网联汽车概论》</h4>
+                            <p>覆盖感知、决策、执行与车路协同，图表丰富，适合作为竞赛集训的入门读物。</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>《中国汽车工业史话》</h4>
+                            <p>从第一辆国产卡车讲到新能源转型，配合红星馆展陈阅读效果更好。</p>
+                        </div>
+                    </div>
+
+                    <h3 id="hours" style="margin-top:56px;">开放时间</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <h4>周一至周五</h4>
+                            <p>08:00—21:30（借还书台 08:30—20:30）</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>周六、周日</h4>
+                            <p>09:00—17:00（四层自习区延至 21:30）</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>考试周</h4>
+                            <p>自习区延至 22:30，借还书台正常开放。</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>寒暑假</h4>
+                            <p>每周二、周四 09:00—16:00 开放，具体以通知公告为准。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+</body>
+</html>

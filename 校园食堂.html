@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园食堂 - 八大菜系</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>TIANJIN BINHAI VOCATIONAL COLLEGE OF AUTOMOTIVE ENGINEERING</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="学院简介.html">学院概况</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="学院简介.html">学院简介</a></li>
+                            <li><a href="现任领导.html">现任领导</a></li>
+                            <li><a href="组织机构.html">组织机构</a></li>
+                            <li><a href="办学理念.html">办学理念</a></li>
+                            <li><a href="发展历程.html">发展历程</a></li>
+                            <li><a href="校园风光.html">校园风光</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="师资队伍.html">师资队伍</a></li>
+                    <li><a href="专业设置.html">专业设置</a></li>
+                    <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                    <li><a href="招生就业.html">招生就业</a></li>
+                    <li><a href="校园食堂.html" class="active">校园食堂</a></li>
+                    <li><a href="红星文化.html">红星文化</a></li>
+                    <li><a href="公益捐赠.html">公益捐赠</a></li>
+                    <li><a href="校园网.html">校园网</a></li>
+                </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background-image:linear-gradient(180deg, rgba(48,6,6,.5), rgba(48,6,6,.68)), url('images/食堂-餐厅1.jpg');">
+        <div>
+            <h2>舌尖上的滨汽</h2>
+            <p>汇聚八大菜系，品味中华美食</p>
+        </div>
+    </div>
+
+    <div class="crumb"><div class="container"><a href="index.html">首页</a><span>/</span><span>舌尖上的滨汽</span></div></div>
+    <div class="page-main">
+        <div class="container">
+            <p style="text-align: center; max-width: 800px; margin: 0 auto 50px; line-height: 1.8; color: #666;">
+                学院食堂设有三个学生餐厅，汇集全国八大菜系特色风味，百余种菜品任君选择。<br>
+所有食材严格把控，明厨亮灶操作，确保师生吃得放心、吃得舒心。<br>
+一食堂主营北方风味，二食堂主营南方风味，三食堂为特色美食广场。</p>
+
+            <div id="lu" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🍜</div>
+                    <h3>鲁菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">鲁菜是八大菜系之首，历史悠久，以鲜香脆嫩、突出本味著称。一食堂二楼鲁菜窗口由山东师傅主理，还原地道齐鲁风味。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-鲁菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>糖醋鲤鱼</h5>
+                        <div class="dish-price">¥18</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-鲁菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>葱烧海参</h5>
+                        <div class="dish-price">¥28</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-鲁菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>九转大肠</h5>
+                        <div class="dish-price">¥16</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-鲁菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>德州扒鸡</h5>
+                        <div class="dish-price">¥22</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="chuan" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🌶️</div>
+                    <h3>川菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">川菜以麻辣鲜香、一菜一格、百菜百味闻名。二食堂川菜窗口正宗川味，麻辣过瘾，是嗜辣同学的最爱。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-川菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>麻婆豆腐</h5>
+                        <div class="dish-price">¥10</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-川菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>宫保鸡丁</h5>
+                        <div class="dish-price">¥14</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-川菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>水煮肉片</h5>
+                        <div class="dish-price">¥18</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-川菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>鱼香肉丝</h5>
+                        <div class="dish-price">¥12</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="yue" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🥢</div>
+                    <h3>粤菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">粤菜清而不淡、鲜而不俗，讲究食材本味。三食堂粤菜窗口提供各式煲仔饭、笼仔蒸饭及粤式靓汤。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-粤菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>叉烧饭</h5>
+                        <div class="dish-price">¥15</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-粤菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>白切鸡饭</h5>
+                        <div class="dish-price">¥17</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-粤菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>煲仔饭</h5>
+                        <div class="dish-price">¥16</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-粤菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>老火靓汤</h5>
+                        <div class="dish-price">¥8</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="su" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🍲</div>
+                    <h3>苏菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">苏菜以浓中带淡、鲜香酥烂著称，刀工精细、注重火候，淮扬风味更是清鲜平和。一食堂一楼苏菜窗口由扬州师傅主理，主打淮扬经典，咸甜适中、汤汁醇厚。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-苏菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>松鼠桂鱼</h5>
+                        <div class="dish-price">¥28</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-苏菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>南京盐水鸭</h5>
+                        <div class="dish-price">¥18</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-苏菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>蟹粉狮子头</h5>
+                        <div class="dish-price">¥16</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-苏菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>蟹黄汤包</h5>
+                        <div class="dish-price">¥12</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="min" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🦐</div>
+                    <h3>闽菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">闽菜刀工精妙、汤菜见长，善用海鲜山珍，讲究"入趣于味"。三食堂闽菜窗口主打福州与闽南风味，汤鲜味醇、酸甜适口，一碗沙茶面最是地道。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-闽菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>佛跳墙</h5>
+                        <div class="dish-price">¥38</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-闽菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>荔枝肉</h5>
+                        <div class="dish-price">¥16</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-闽菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>沙茶面</h5>
+                        <div class="dish-price">¥14</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-闽菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>海蛎煎</h5>
+                        <div class="dish-price">¥15</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="zhe" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🐟</div>
+                    <h3>浙菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">浙菜清鲜脆嫩、本色本味，讲究时令食材与火候分寸，杭帮菜更是清爽不腻。一食堂二楼浙菜窗口主打杭州风味，酸甜鲜香、原汁原味。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-浙菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>西湖醋鱼</h5>
+                        <div class="dish-price">¥22</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-浙菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>东坡肉</h5>
+                        <div class="dish-price">¥18</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-浙菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>龙井虾仁</h5>
+                        <div class="dish-price">¥26</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-浙菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>宋嫂鱼羹</h5>
+                        <div class="dish-price">¥12</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="xiang" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🌶️</div>
+                    <h3>湘菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">湘菜以酸辣鲜香、浓淡分明为特色，口味厚重。二食堂湘菜窗口主打湖南农家菜，香辣下饭。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-湘菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>剁椒鱼头</h5>
+                        <div class="dish-price">¥25</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-湘菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>小炒黄牛肉</h5>
+                        <div class="dish-price">¥20</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-湘菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>毛氏红烧肉</h5>
+                        <div class="dish-price">¥16</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-湘菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>口味鸡</h5>
+                        <div class="dish-price">¥18</div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="hui" class="cuisine-section">
+                <div class="cuisine-header">
+                    <div class="cuisine-icon">🍖</div>
+                    <h3>徽菜窗口</h3>
+                </div>
+                <p style="margin-bottom: 20px; color: #666;">徽菜重油重色、讲究火功，善烧善炖，尤以山珍野味见长，咸鲜微辣、原汁原味。二食堂徽菜窗口主打徽州传统风味，臭鳜鱼、毛豆腐都是必点招牌。</p>
+                <div class="dish-grid">
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-徽菜-1.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>徽州臭鳜鱼</h5>
+                        <div class="dish-price">¥26</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-徽菜-2.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>毛豆腐</h5>
+                        <div class="dish-price">¥12</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-徽菜-3.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>胡适一品锅</h5>
+                        <div class="dish-price">¥30</div>
+                    </div>
+                    <div class="dish-item">
+                        <div class="dish-img"><img src="images/菜品-徽菜-4.jpg" alt="食堂菜品" loading="lazy"></div>
+                        <h5>徽州烧饼</h5>
+                        <div class="dish-price">¥6</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <p style="color: #999; font-size: 14px;">营业时间：早餐 6:30-9:00 | 午餐 11:00-13:30 | 晚餐 17:00-19:30</p>
+                <p style="color: #999; font-size: 14px;">食堂支持校园卡、微信、支付宝多种支付方式</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+</body>
+</html>

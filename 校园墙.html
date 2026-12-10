@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园墙 - 校园网</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>校园综合服务平台</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">返回官网</a></li>
+                        <li><a href="校园网.html">校园网首页</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                        <li><a href="课程表.html">课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                        <li><a href="校园墙.html" class="active">校园墙</a></li>
+                        <li><a href="校园外卖.html">校园外卖</a></li>
+                        <li><a href="匿名树洞.html">匿名树洞</a></li>
+                        <li><a href="登录.html">退出登录</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background-image:linear-gradient(180deg, rgba(48,6,6,.5), rgba(48,6,6,.68)), url('images/横幅-校园网.jpg');">
+        <div>
+            <h2>校园墙</h2>
+            <p>Campus Wall</p>
+        </div>
+    </div>
+
+    <div class="crumb"><div class="container"><a href="index.html">首页</a><span>/</span><span>校园墙</span></div></div>
+    <div class="page-main">
+        <div class="container">
+                        <div class="wall-container" data-board="wall">
+                <div class="wall-sidebar">
+                    <h3>校园墙</h3>
+                    <ul>
+                        <li class="active" data-cat="全部">全部动态</li>
+                        <li data-cat="学习交流">学习交流</li>
+                        <li data-cat="社团活动">社团活动</li>
+                        <li data-cat="失物招领">失物招领</li>
+                        <li data-cat="二手交易">二手交易</li>
+                        <li data-cat="校园吐槽">校园吐槽</li>
+                    </ul>
+                    <button class="post-btn" onclick="openPostModal()">发布动态</button>
+                    <p class="wall-tip">发布后即时显示在列表；自己发的动态可编辑、可删除，也可以按分类或关键词筛选。</p>
+                </div>
+
+                <div class="wall-main">
+                    <div class="board-toolbar">
+                        <label class="board-search"><img src="images/icons/搜索.svg" alt=""><input id="wallSearch" type="search" placeholder="搜索动态、作者或分类…"></label>
+                        <span class="board-count" id="wallCount"></span>
+                    </div>
+                    <div id="wallList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="post-modal" id="postModal">
+        <div class="modal-content">
+            <h3>发布动态</h3>
+            <textarea id="postText" placeholder="分享你的校园生活..."></textarea>
+            <div class="modal-meta">
+                <label>分类
+                    <select id="postCat">
+                        <option value="学习交流">学习交流</option>
+                        <option value="社团活动">社团活动</option>
+                        <option value="失物招领">失物招领</option>
+                        <option value="二手交易">二手交易</option>
+                        <option value="校园吐槽" selected>校园吐槽</option>
+                    </select>
+                </label>
+            </div>
+            <div class="modal-btns">
+                <button class="btn-cancel" onclick="closePostModal()">取消</button>
+                <button class="btn-submit" onclick="submitPost()">发布</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+<script src="js/board.js"></script>
+</body>
+</html>

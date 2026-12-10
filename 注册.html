@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园网注册 - 天津滨海汽车工程职业学院</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>校园统一身份认证平台</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">返回首页</a></li>
+                        <li><a href="校园网.html">校园网</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="auth-wrap">
+        <div class="auth-split">
+            <aside class="auth-intro">
+                <span class="kick">Create Account</span>
+                <h2>注册一次，<br>校园生活<em>从此连通</em></h2>
+                <p class="lead">账号开通后即可使用课程表、图书借阅、通知公告、校园墙、匿名树洞、校园外卖与志愿服务，无需二次申请。</p>
+                <ul class="auth-list">
+                    <li><strong>三步完成</strong><span>填写学号与姓名 → 设置密码 → 绑定手机号，提交即开通。</span></li>
+                    <li><strong>信息准确</strong><span>姓名须与学籍一致，用于成绩、奖助与志愿时长认定。</span></li>
+                    <li><strong>密码安全</strong><span>建议 6—16 位字母与数字组合，勿使用生日或简单重复字符。</span></li>
+                </ul>
+                <p class="auth-note">注册信息由学院信息中心审核，如提示学号不存在，请联系所在系部教学秘书核对学籍状态。</p>
+            </aside>
+
+            <div class="auth-side-form">
+                <h2>校园网注册</h2>
+                <p class="auth-sub">填写真实学籍信息以便审核</p>
+                <form onsubmit="handleRegister(event)">
+                    <div class="form-group">
+                        <label>学号</label>
+                        <input id="regId" type="text" placeholder="请输入学号（如 2503020408）" required>
+                    </div>
+                    <div class="form-group">
+                        <label>姓名</label>
+                        <input id="regName" type="text" placeholder="请输入真实姓名" required>
+                    </div>
+                    <div class="form-group">
+                        <label>设置密码</label>
+                        <input id="regPwd" type="password" placeholder="请设置密码（6-16位）" required>
+                    </div>
+                    <div class="form-group">
+                        <label>确认密码</label>
+                        <input id="regPwd2" type="password" placeholder="请再次输入密码" required>
+                    </div>
+                    <div class="form-group">
+                        <label>手机号</label>
+                        <input id="regPhone" type="tel" placeholder="请输入手机号" required>
+                    </div>
+                    <p class="auth-error" id="regError"></p>
+                    <button type="submit" class="btn-auth">注 册</button>
+                </form>
+                <div class="auth-tip">
+                    已有账号？<a href="登录.html">立即登录</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        var DEFAULT_ID = '2503020408';
+        function loadAccounts() {
+            try { return JSON.parse(localStorage.getItem('binqi-accounts-v1') || '[]'); } catch (e) { return []; }
+        }
+        function showError(msg) {
+            var el = document.getElementById('regError');
+            if (el) { el.textContent = msg; el.classList.add('on'); }
+        }
+        function handleRegister(e) {
+            e.preventDefault();
+            var id = (document.getElementById('regId').value || '').replace(/\s+/g, '');
+            var name = (document.getElementById('regName').value || '').trim();
+            var pwd = (document.getElementById('regPwd').value || '').trim();
+            var pwd2 = (document.getElementById('regPwd2').value || '').trim();
+            var phone = (document.getElementById('regPhone').value || '').trim();
+            var err = document.getElementById('regError');
+            if (err) { err.textContent = ''; err.classList.remove('on'); }
+
+            if (!/^\d{6,12}$/.test(id)) { showError('学号应为 6—12 位数字'); return; }
+            if (name.length < 2) { showError('请输入真实姓名'); return; }
+            if (!/^1\d{10}$/.test(phone)) { showError('请输入 11 位手机号'); return; }
+            if (pwd.length < 6 || pwd.length > 16) { showError('密码长度需为 6—16 位'); return; }
+            if (pwd !== pwd2) { showError('两次输入的密码不一致'); return; }
+            if (id === DEFAULT_ID) { showError('该学号已存在（默认演示账号），请直接登录'); return; }
+
+            var list = loadAccounts();
+            for (var i = 0; i < list.length; i++) {
+                if (list[i].id === id) { showError('学号 ' + id + ' 已注册，请直接登录'); return; }
+            }
+            list.push({ id: id, name: name, pwd: pwd, phone: phone, at: Date.now() });
+            try { localStorage.setItem('binqi-accounts-v1', JSON.stringify(list)); } catch (e2) {
+                showError('浏览器本地存储不可用，注册未保存');
+                return;
+            }
+            // 注册只建档，不自动登录
+            window.location.href = '登录.html?registered=1&id=' + encodeURIComponent(id);
+        }
+    </script>
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+</body>
+</html>

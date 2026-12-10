@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>购物车结算 - 校园网</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>校园综合服务平台</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">返回官网</a></li>
+                        <li><a href="校园网.html">校园网首页</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                        <li><a href="课程表.html">课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                        <li><a href="校园墙.html">校园墙</a></li>
+                        <li><a href="校园外卖.html">校园外卖</a></li>
+                        <li><a href="购物车.html" class="active">购物车</a></li>
+                        <li><a href="匿名树洞.html">匿名树洞</a></li>
+                        <li><a href="登录.html">退出登录</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background-image:linear-gradient(180deg, rgba(48,6,6,.5), rgba(48,6,6,.68)), url('images/食堂-餐厅1.jpg');">
+        <div>
+            <h2>我的购物车</h2>
+            <p>My Cart</p>
+        </div>
+    </div>
+
+    <div class="crumb"><div class="container"><a href="index.html">首页</a><span>/</span><span>我的购物车</span></div></div>
+    <div class="page-main">
+        <div class="container">
+            <h3 style="text-align:center; margin-bottom:30px;">我的购物车</h3>
+
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>商品信息</th>
+                        <th>单价</th>
+                        <th>数量</th>
+                        <th>小计</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="cartBody">
+                    <tr>
+                        <td>
+                            <span class="cart-food-img"><img src="images/外卖-黄焖鸡.jpg" alt="美食" loading="lazy"></span>
+                            黄焖鸡米饭
+                        </td>
+                        <td>¥15</td>
+                        <td>
+                            <div class="quantity-control">
+                                <button onclick="changeQuantity(0, -1)">-</button>
+                                <span id="q0">1</span>
+                                <button onclick="changeQuantity(0, 1)">+</button>
+                            </div>
+                        </td>
+                        <td id="s0">¥15</td>
+                        <td><a href="javascript:void(0)" style="color:#ff4500;" onclick="removeItem(0)">删除</a></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span class="cart-food-img"><img src="images/食堂-餐厅1.jpg" alt="美食" loading="lazy"></span>
+                            珍珠奶茶
+                        </td>
+                        <td>¥8</td>
+                        <td>
+                            <div class="quantity-control">
+                                <button onclick="changeQuantity(1, -1)">-</button>
+                                <span id="q1">2</span>
+                                <button onclick="changeQuantity(1, 1)">+</button>
+                            </div>
+                        </td>
+                        <td id="s1">¥16</td>
+                        <td><a href="javascript:void(0)" style="color:#ff4500;" onclick="removeItem(1)">删除</a></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <span class="cart-food-img"><img src="images/外卖-鸡腿堡.jpg" alt="美食" loading="lazy"></span>
+                            香辣鸡腿堡
+                        </td>
+                        <td>¥12</td>
+                        <td>
+                            <div class="quantity-control">
+                                <button onclick="changeQuantity(2, -1)">-</button>
+                                <span id="q2">1</span>
+                                <button onclick="changeQuantity(2, 1)">+</button>
+                            </div>
+                        </td>
+                        <td id="s2">¥12</td>
+                        <td><a href="javascript:void(0)" style="color:#ff4500;" onclick="removeItem(2)">删除</a></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="cart-summary">
+                <div style="margin-bottom:10px;">商品总数：<span id="totalQty">4</span> 份</div>
+                <div class="total-price">应付总额：<span id="totalPrice">¥43</span></div>
+                <button class="btn-checkout" onclick="checkout()">提交订单</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let cart = [
+            { name: '黄焖鸡米饭', price: 15, quantity: 1 },
+            { name: '珍珠奶茶', price: 8, quantity: 2 },
+            { name: '香辣鸡腿堡', price: 12, quantity: 1 }
+        ];
+
+        function render() {
+            let totalQty = 0;
+            let totalPrice = 0;
+
+            cart.forEach((item, index) => {
+                document.getElementById('q' + index).textContent = item.quantity;
+                document.getElementById('s' + index).textContent = '¥' + (item.price * item.quantity);
+                totalQty += item.quantity;
+                totalPrice += item.price * item.quantity;
+            });
+
+            document.getElementById('totalQty').textContent = totalQty;
+            document.getElementById('totalPrice').textContent = '¥' + totalPrice;
+        }
+
+        function changeQuantity(index, delta) {
+            cart[index].quantity += delta;
+            if (cart[index].quantity < 1) cart[index].quantity = 1;
+            render();
+        }
+
+        function removeItem(index) {
+            cart.splice(index, 1);
+            alert('商品已删除');
+            location.reload();
+        }
+
+        function checkout() {
+            alert('订单提交成功！请等待配送。');
+        }
+
+        render();
+    </script>
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+</body>
+</html>

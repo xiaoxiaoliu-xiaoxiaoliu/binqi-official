@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课程表 - 校园网</title>
+    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/mobile.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-in">
+            <div class="tb-links">
+                <a href="校园网.html">校园网</a>
+                <a href="图书借阅.html">图书馆</a>
+                <a href="个人中心.html">个人中心</a>
+                <a href="通知公告.html">通知公告</a>
+                <a href="招生就业.html">招生咨询</a>
+            </div>
+            <div class="lang-switcher">
+                <select id="langSelect" aria-label="语言切换 / Language">
+                    <option value="zh">简体中文</option>
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                    <option value="ko">한국어</option>
+                    <option value="fr">Français</option>
+                    <option value="de">Deutsch</option>
+                    <option value="ru">Русский</option>
+                    <option value="es">Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="container">
+            <div class="header-main">
+                <div class="logo-area">
+                    <a class="logo-img" href="index.html" aria-label="返回首页"><img src="images/校徽.png" alt="天津滨海汽车工程职业学院校徽"></a>
+                    <div class="school-name">
+                        <h1>天津滨海汽车工程职业学院</h1>
+                        <p>校园综合服务平台</p>
+                    </div>
+                </div>
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html">返回官网</a></li>
+                        <li><a href="校园网.html">校园网首页</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                        <li><a href="课程表.html" class="active">课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                        <li><a href="校园墙.html">校园墙</a></li>
+                        <li><a href="校园外卖.html">校园外卖</a></li>
+                        <li><a href="匿名树洞.html">匿名树洞</a></li>
+                        <li><a href="登录.html">退出登录</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="page-banner" style="background-image:linear-gradient(180deg, rgba(48,6,6,.5), rgba(48,6,6,.68)), url('images/风光-教学楼.jpg');">
+        <div>
+            <h2>我的课程表</h2>
+            <p>My Timetable</p>
+        </div>
+    </div>
+
+    <div class="crumb"><div class="container"><a href="index.html">首页</a><span>/</span><span>我的课程表</span></div></div>
+    <div class="page-main">
+        <div class="container">
+            <h3 style="text-align:center; margin-bottom:30px;">我的课程表</h3>
+
+            <div style="overflow-x:auto;">
+                <table class="schedule-table">
+                    <thead>
+                        <tr>
+                            <th>时间</th>
+                            <th>周一</th>
+                            <th>周二</th>
+                            <th>周三</th>
+                            <th>周四</th>
+                            <th>周五</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>08:30-09:10</td>
+                            <td class="course-cell">新能源汽车概论<br>1-201教室</td>
+                            <td class="course-cell green">高等数学<br>1-305教室</td>
+                            <td class="course-cell">大学英语<br>1-203教室</td>
+                            <td class="course-cell orange">汽车电工电子<br>实训A楼</td>
+                            <td class="course-cell purple">思想道德与法治<br>1-202教室</td>
+                        </tr>
+                        <tr>
+                            <td>09:20-10:00</td>
+                            <td class="course-cell">新能源汽车概论<br>1-201教室</td>
+                            <td class="course-cell green">高等数学<br>1-305教室</td>
+                            <td class="course-cell">大学英语<br>1-203教室</td>
+                            <td class="course-cell orange">汽车电工电子<br>实训A楼</td>
+                            <td class="course-cell purple">思想道德与法治<br>1-202教室</td>
+                        </tr>
+                        <tr>
+                            <td>10:20-11:00</td>
+                            <td class="course-cell orange">机械基础<br>实训B楼</td>
+                            <td class="course-cell purple">体育<br>体育场</td>
+                            <td class="course-cell green">计算机应用<br>机房201</td>
+                            <td class="course-cell">汽车构造<br>1-301教室</td>
+                            <td class="course-cell">新能源汽车技术<br>1-401教室</td>
+                        </tr>
+                        <tr>
+                            <td>11:10-11:50</td>
+                            <td class="course-cell orange">机械基础<br>实训B楼</td>
+                            <td class="course-cell purple">体育<br>体育场</td>
+                            <td class="course-cell green">计算机应用<br>机房201</td>
+                            <td class="course-cell">汽车构造<br>1-301教室</td>
+                            <td class="course-cell">新能源汽车技术<br>1-401教室</td>
+                        </tr>
+                        <tr>
+                            <td>14:00-14:40</td>
+                            <td class="course-cell green">毛泽东思想概论<br>1-204教室</td>
+                            <td class="course-cell">汽车传感器技术<br>1-302教室</td>
+                            <td class="course-cell orange">动力电池技术<br>实训C楼</td>
+                            <td class="course-cell purple">大学物理<br>1-303教室</td>
+                            <td class="course-cell">职业发展规划<br>1-205教室</td>
+                        </tr>
+                        <tr>
+                            <td>14:50-15:30</td>
+                            <td class="course-cell green">毛泽东思想概论<br>1-204教室</td>
+                            <td class="course-cell">汽车传感器技术<br>1-302教室</td>
+                            <td class="course-cell orange">动力电池技术<br>实训C楼</td>
+                            <td class="course-cell purple">大学物理<br>1-303教室</td>
+                            <td class="course-cell">职业发展规划<br>1-205教室</td>
+                        </tr>
+                        <tr>
+                            <td>15:40-16:20</td>
+                            <td class="course-cell purple">英语听力<br>语音室101</td>
+                            <td class="course-cell orange">驱动电机技术<br>实训C楼</td>
+                            <td class="course-cell">汽车电控技术<br>1-402教室</td>
+                            <td class="course-cell green">线性代数<br>1-304教室</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>16:30-17:10</td>
+                            <td class="course-cell purple">英语听力<br>语音室101</td>
+                            <td class="course-cell orange">驱动电机技术<br>实训C楼</td>
+                            <td class="course-cell">汽车电控技术<br>1-402教室</td>
+                            <td class="course-cell green">线性代数<br>1-304教室</td>
+                            <td></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin-top:30px; padding:20px; background:#f8f8f8; border-radius:8px;">
+                <h4 style="margin-bottom:15px;">说明</h4>
+                <ul style="padding-left:20px;">
+                    <li>本表为示例课程表，实际课表以教务系统安排为准。</li>
+                    <li>实训课程请提前准备劳保用品和实训手册。</li>
+                    <li>如有调课、停课信息，请关注班级群和通知公告。</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>天津滨海汽车工程职业学院</h4>
+                    <p>地址：天津市滨海新区</p>
+                    <p>邮编：300000</p>
+                    <p>电话：022-XXXXXXXX</p>
+                </div>
+                <div class="footer-col">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="学院简介.html">学院概况</a></li>
+                        <li><a href="滨汽新闻.html">滨汽新闻</a></li>
+                        <li><a href="招生就业.html">招生信息</a></li>
+                        <li><a href="通知公告.html">通知公告</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>校园生活</h4>
+                    <ul>
+                        <li><a href="校园食堂.html">校园食堂</a></li>
+                        <li><a href="红星文化.html">红星文化</a></li>
+                        <li><a href="学生社团.html">学生社团</a></li>
+                        <li><a href="志愿服务.html">志愿服务</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>学生服务</h4>
+                    <ul>
+                        <li><a href="登录.html">统一登录</a></li>
+                        <li><a href="课程表.html">我的课程表</a></li>
+                        <li><a href="图书借阅.html">图书借阅</a></li>
+                        <li><a href="个人中心.html">个人中心</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2026 天津滨海汽车工程职业学院 版权所有</p>
+            </div>
+        </div>
+    </footer>
+<script src="js/i18n-dict.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/login-guard.js"></script>
+</body>
+</html>
